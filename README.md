@@ -1,5 +1,6 @@
-<br> Free Preview : https://dhruvprajapati6.github.io/AuraBook </br>
-
+<a href="https://dhruvprajapati6.github.io/AuraBook" target="_blank">
+  <img src="https://img.shields.io/badge/🚀_Live_Preview-AuraBook-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="AuraBook Live Preview"/>
+</a>
 <p align="center">  <img src="aurabook-banner.svg" alt="AuraBook — Smart Book Exchange and Learning Platform" width="100%">
 </p>
 
