@@ -1,6 +1,14 @@
-<a href="https://dhruvprajapati6.github.io/AuraBook">
-  <img src="https://img.shields.io/badge/✨_EXPLORE_AURABOOK-LIVE_DEMO-6366F1?style=for-the-badge&logo=vercel&logoColor=white" />
-</a>
+
+<p align="center">
+  <a href="https://dhruvprajapati6.github.io/AuraBook">
+    <img src="https://img.shields.io/badge/🚀_EXPLORE_AURABOOK-LIVE_PREVIEW-6C63FF?style=for-the-badge&logo=github&logoColor=white" alt="Explore AuraBook Live Preview"/>
+  </a>
+</p>
+
+<p align="center">
+  <b>Experience AuraBook — Your Smart Book Exchange & Learning Platform.</b>
+</p>
+
 <p align="center">  <img src="aurabook-banner.svg" alt="AuraBook — Smart Book Exchange and Learning Platform" width="100%">
 </p>
 
