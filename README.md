@@ -1,7 +1,7 @@
-
+<br>    
 <p align="center">
   <a href="https://dhruvprajapati6.github.io/AuraBook">
-    <img src="https://img.shields.io/badge/🚀_EXPLORE_AURABOOK-LIVE_PREVIEW-6C63FF?style=for-the-badge&logo=github&logoColor=white" alt="Explore AuraBook Live Preview"/>
+    <img src="https://img.shields.io/badge/🚀_EXPLORE_AURABOOK-LIVE_PREVIEW-6C63FF?style=for-the-badge&logo=github&logoColor=white" alt="Explore AuraBook Live Preview"/> </br>
   </a>
 </p>
 
